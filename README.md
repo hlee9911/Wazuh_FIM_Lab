@@ -33,7 +33,7 @@ environment for all six experiments.
 
 *Figure 1. Wazuh dashboard showing both agents in an active state.*
 
-## Experiments and Results
+## Experiments and Results Summary
 
 | # | Experiment | Result |
 |---|------------|--------|
@@ -76,5 +76,5 @@ multiple scan cycles and measuring dashboard visibility time.
 
 ## Documentation
 
-- [Technical Report (PDF)](Wazuh-FIM-Technical-Report.pdf)
+- [Full Technical Report](Wazuh-FIM-Technical-Report.pdf)
 - [Supporting Screenshots](evidence/)
